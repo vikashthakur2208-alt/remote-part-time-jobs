@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remote Part-Time Jobs — Checked Worldwide Roles</title>
+  <meta name="description" content="Checked worldwide remote, part-time and flexible individual-contributor jobs with pay shown. No API fees.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Remote Part-Time Jobs</h1>
+    <p>Checked worldwide remote, part-time and flexible individual-contributor roles. Pay and region are shown as listed on the source page. Anything the source page does not show is marked Unknown — never guessed.</p>
+  </header>
+
+  <main>
+    <section class="filters" aria-label="Job filters">
+      <label>
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Title, company, skill…" autocomplete="off">
+      </label>
+      <label>
+        <span>Category</span>
+        <select id="category">
+          <option value="">All categories</option>
+        </select>
+      </label>
+      <label>
+        <span>Region</span>
+        <select id="region">
+          <option value="">All regions</option>
+          <option value="worldwide">Worldwide</option>
+          <option value="remote-unknown">Remote (no country list shown)</option>
+        </select>
+      </label>
+      <label>
+        <span>Shown pay reaches at least</span>
+        <select id="minPay">
+          <option value="0">Any shown pay</option>
+          <option value="50">$50/hr</option>
+          <option value="80">$80/hr</option>
+          <option value="95">$95/hr</option>
+          <option value="120">$120/hr</option>
+        </select>
+      </label>
+      <label>
+        <span>Sort by</span>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="pay-desc">Shown pay, high to low</option>
+          <option value="pay-asc">Shown pay, low to high</option>
+          <option value="title">Title A–Z</option>
+          <option value="company">Company A–Z</option>
+        </select>
+      </label>
+    </section>
+
+    <p id="count" class="count" role="status"></p>
+    <p id="payNote" class="pay-note">The pay filter uses the highest rate shown on the source page. “Up to” pay is a maximum, not a guaranteed rate.</p>
+
+    <section id="jobs" class="jobs-grid" aria-label="Checked jobs"></section>
+    <p id="empty" class="empty" hidden>No checked jobs match these filters. Try clearing the search or choosing a lower pay filter.</p>
+    <p id="error" class="error" hidden></p>
+
+    <noscript><p class="empty">Enable JavaScript to see the checked jobs, or open jobs.json directly.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <p>Verified Active means the source page was opened and appeared open on the verified date shown on the card. Always confirm pay, hours and region on the source page before applying.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
